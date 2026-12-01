@@ -1,2 +1,1 @@
-
-shit in wip but dni lethalvoltage/medicalcard (dessa x dioda)
+‎$\color{#FFF00}{\textsf{hey guys this a wip}}$
