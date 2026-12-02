@@ -1,10 +1,9 @@
-<div align="center">
+<div align="right">
 
-  <table border="3">
+  <table border="1">
      <tr>
        <td>
          <br>
+<p align="center"> <br>$\color{#ffffff}{\textsf{‎wip!}}$</p> </br>
 
-$\color{#5b0710}{\textsf{‎lunive / sylvester}}$
-
-<p align="center"><img src="https://komarev.com/ghpvc/?username=anglwngs&style=plastic&label=ᛝ+‎‎remnants+&color=97D42E&abbreviated=true">
+<p align="right"><img src="https://komarev.com/ghpvc/?username=anglwngs&style=plastic&label=ᛝ+‎‎remnants+&color=97D42E&abbreviated=true">
